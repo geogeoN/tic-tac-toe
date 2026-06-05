@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Tic Tac Toe</title>
+</head>
+<body>
+    <div class="game">
+        <div class="game__header">
+            <div class="game__logo">
+                <img 
+                class="game__logo_cross-icon"
+                src="img/cross.svg" 
+                alt="Cross"
+                width="31" height="31">
+                <img
+                class="game__logo_circle-icon" 
+                src="img/circle.svg" 
+                alt="Circle"
+                width="31" height="31">
+            </div>
+            <div class="game__queue">
+                <img 
+                class="game__queue-icon"
+                src="img/cross.svg" 
+                alt="Cross"
+                width="20" height="20">
+                <div class="game__queue_body">
+                    turn
+                </div>
+            </div>
+            <div class="game__repeat-button">
+                <button class="repeat-button" type="button"></button>
+            </div>
+        </div>
+        <div class="game__playground">
+            <div class="game__playground_input-row">
+                <div class="game__playground_input-place">
+                </div>
+                <div class="game__playground_input-place filled">
+                    <img 
+                    class="placer"
+                    src="img/cross.svg" 
+                    alt="cross" 
+                    width="63" height="63">
+                </div>
+                <div class="game__playground_input-place filled">
+                    <img 
+                    class="placer"
+                    src="img/circle.svg" 
+                    alt="cross" 
+                    width="63" height="63">
+                </div>
+            </div>
+            <div class="game__playground_input-row">
+                <div class="game__playground_input-place filled">
+                    <img 
+                    class="placer"
+                    src="img/cross.svg" 
+                    alt="cross" 
+                    width="63" height="63">
+                </div>
+                <div class="game__playground_input-place filled">
+                    <img 
+                    class="placer"
+                    src="img/circle.svg" 
+                    alt="cross" 
+                    width="63" height="63">
+                </div>
+                <div class="game__playground_input-place filled">
+                    <img 
+                    class="placer"
+                    src="img/cross.svg" 
+                    alt="cross" 
+                    width="63" height="63">
+                </div>
+            </div>
+            <div class="game__playground_input-row">
+                <div class="game__playground_input-place">
+                </div>
+                <div class="game__playground_input-place filled">
+                    <img 
+                    class="placer"
+                    src="img/circle.svg" 
+                    alt="cross" 
+                    width="63" height="63">
+                </div>
+                <div class="game__playground_input-place filled">
+                    <img 
+                    class="placer"
+                    src="img/cross.svg" 
+                    alt="cross" 
+                    width="63" height="63">
+                </div>
+            </div>
+        </div>
+        <div class="game__footer">
+            <div class="game__stat">
+                <div class="stat-title">X (YOU)</div>
+                <div class="stat-value">14</div>
+            </div>
+            <div class="game__stat">
+                <div class="stat-title">TIES</div>
+                <div class="stat-value">32</div>
+            </div>
+            <div class="game__stat">
+                <div class="stat-title">O (CPU)</div>
+                <div class="stat-value">11</div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
